@@ -7598,6 +7598,7 @@
           "table": {
             "has_column_header": true,
             "has_row_header": false,
+            "merged_cells": [],
             "table_width": 2
           },
           "type": "table"
@@ -12770,6 +12771,7 @@
           "table": {
             "has_column_header": true,
             "has_row_header": false,
+            "merged_cells": [],
             "table_width": 2
           },
           "type": "table"
@@ -16092,6 +16094,7 @@
           "table": {
             "has_column_header": true,
             "has_row_header": false,
+            "merged_cells": [],
             "table_width": 2
           },
           "type": "table"
@@ -17656,6 +17659,7 @@
           "table": {
             "has_column_header": true,
             "has_row_header": false,
+            "merged_cells": [],
             "table_width": 2
           },
           "type": "table"
